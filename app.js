@@ -129,7 +129,8 @@ function runReveal() {
         autoAlpha: 1,
         y: -10,
         duration: 1,
-        ease: "power2.out"
+        ease: "power2.out",
+        pointerEvents: "auto"
     }, "+=2");
 }
 
@@ -172,7 +173,8 @@ function runEmotionalMessage() {
                 y: -10,
                 duration: 1,
                 delay: 1,
-                ease: "power2.out"
+                ease: "power2.out",
+                pointerEvents: "auto"
             });
         }
     });
@@ -204,7 +206,8 @@ function runFinalScene() {
     .to(btnFinish, {
         autoAlpha: 1,
         y: -10,
-        duration: 1
+        duration: 1,
+        pointerEvents: "auto"
     }, "+=1");
 }
 
